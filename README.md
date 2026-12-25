@@ -110,5 +110,5 @@ To build SM64EX Star Road use the following code in termux and press enter.
 
 ```
 bash <(curl -Ls https://github.com/izzy2fancy/termux-packages/raw/patch-2/packages/bash/build-starroad.sh)
-```
+```test
 
